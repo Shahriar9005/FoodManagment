@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">UniDining Pro</string>
+    <string name="title_activity_main">UniDining Pro</string>
+    <string name="package_name">com.unidining.mealapp</string>
+    <string name="custom_url_scheme">com.unidining.mealapp</string>
+</resources>
