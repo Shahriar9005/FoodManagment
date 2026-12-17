@@ -1,0 +1,24 @@
+{
+  "name": "university-meal-management-system",
+  "version": "1.0.0",
+  "description": "Production-ready University Meal Management System with Separate Student, Staff, and Admin Portals",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test",
+    "seed": "npm --prefix backend run seed",
+    "migrate": "npm --prefix backend run migrate",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build"
+  },
+  "keywords": [
+    "university",
+    "meal-management",
+    "qr-code",
+    "postgresql",
+    "firebase-auth",
+    "nextjs",
+    "express"
+  ],
+  "author": "Shahriar Mahmud Apurbo <shahriar9005@gmail.com>",
+  "license": "ISC"
+}
